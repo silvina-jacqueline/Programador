@@ -3,3 +3,7 @@ leche
 azúcar
 harina
 manteca
+
+banana
+manzana
+naranja
