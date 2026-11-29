@@ -2,12 +2,13 @@
 
 /*
 
+=         (asignación)
 ==        (igualdad)
 !=        (diferente)  
 >         (mayor)
 <         (menor) 
 >=        (mayor o igual que)
-<=        (menor a igual que)
+<=        (menor o igual que)
 
 */
 
