@@ -1,0 +1,35 @@
+h1{text-transform: uppercase;
+    color: white;
+    background-color: rgb(209, 154, 154);
+    text-align: center;
+}
+img{border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+h2{font-family:Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-align: center;
+    color: rgb(204, 137, 137);
+}
+h3{text-indent: 50px;
+    background-color: rgb(209, 154, 154);
+    color: white;
+}
+ul{list-style-type: none;
+    color: rgb(46, 46, 46);
+    text-indent: 50.5px;
+}
+ol{list-style-type: none;
+    color: rgb(46, 46, 46);
+    text-indent: 50.5px;
+}
+p{text-indent: 50px;
+    color: rgb(46, 46, 46);
+    text-align: justify;
+}
+h4{font-family: Arial, Helvetica, sans-serif;
+    text-indent: 50px;
+    background-color: rgb(128, 128, 128);
+    color: white;
+}
