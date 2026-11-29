@@ -7,4 +7,4 @@ for (let i = 0; i < numeros.length; i++) {
   }
 }
 
-console.log(El mayor es: ${mayor});
+console.log(`El mayor es: ${mayor}`);
