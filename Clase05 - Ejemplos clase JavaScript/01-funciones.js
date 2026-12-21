@@ -2,7 +2,7 @@ function suma (a,b){
     return a + b;
 }
 
-const resultado = suma(10,5);
+const resultado = suma(55,5);
 
 console.log(resultado)
 
