@@ -6,7 +6,7 @@ function calcularDescuento(precio, descuento){
     return preciocondescuento
 }
 
-const precioprenda = 10000;
+const precioprenda = 23000;
 const descuentohoy = 35;
 
 const preciofinal = calcularDescuento(precioprenda, descuentohoy)
