@@ -4,6 +4,13 @@
   font-style: normal;
 }
 
-.footer {
+footer {
   background-color: #bb4c20;
+}
+
+.hero {
+  background-image: url("../img/01.jpeg") no-repeat;
+  background-size: cover;
+  height: 0.5vh;
+  min-height: 600px;
 }
