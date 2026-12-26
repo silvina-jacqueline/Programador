@@ -14,6 +14,7 @@
 </head>
 
 <body>
+    <!-- Inicio Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">Beer</a>
@@ -40,33 +41,100 @@
             </div>
         </div>
     </nav>
+    <!-- Fin Navbar -->
 
     <div class="container-fluid"></div>
-        <div id="home" class="row align-items-center hero">
-            <div class="col-lg-3 offset-lg-2">
-                 <p>Bajada</p>
-                 <h1>Título principal</h1>
-                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+    <div id="home" class="row align-items-center hero">
+        <div class="col-lg-3 offset-lg-2">
+            <p>Bajada</p>
+            <h1>Título principal</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
                 dolore magna aliqua.</p>
-            </div>
-        </div>
-
-        <div class="row-my-3">
-             <div id="novedaes" class="col-md-5 offset-md-2">
-                <h2>Novedaes</h2>
-                <ul class="lista-novedades">
-                    <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas1</a></li>
-                    <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas2</a></li>
-                    <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas3</a></li>
-                    <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas4</a></li>
-                    <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas5</a></li>
-                </ul>
-             </div>
         </div>
     </div>
 
+    <div class="row-my-3">
+        <!-- Inicio Novedades -->
+        <div id="novedaes" class="col-md-5 offset-md-2">
+            <h2>Novedades</h2>
+            <ul class="lista-novedades">
+                <li><a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal"><img
+                            src="img/novedades01.jpg">Nuevas recetas1</a></li>
+                <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas2</a></li>
+                <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas3</a></li>
+                <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas4</a></li>
+                <li><a href="#"><img src="img/novedades01.jpg">Nuevas recetas5</a></li>
+            </ul>
+        </div>
+        <!-- Fin Novedades -->
+
+        <!-- Inicio Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal título</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h1>Modal prueba</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Fin Modal -->
+    </div>
+
+    <div class="col-md-3 my-3">
+        <!--Inicio Testimonios-->
+        <div class="rounded py-5 testimonios">
+            <h2 class="text-center">Testimonios</h2>
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="true">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="testimonio">
+                            <h5>La mejor birra del mundo.</h5>
+                            <p>Francisco, Monte Grande</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonio">
+                            <h5>Gran variedad de cervezas artesanales.</h5>
+                            <p>Flavia, Devoto</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonio">
+                            <h5>Excelente servicio y ambiente.</h5>
+                            <p>Juan, Palermo</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <!--Fin Testimonios-->
+    </div>
+
     <footer>
-        <p class="text-center">Diseñador por: Silvina Repossi 2026</p>
+        <p class="text-center">Diseñado por: Silvina Repossi 2026</p>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
