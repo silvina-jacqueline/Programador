@@ -1,16 +1,21 @@
-.alfa-slab-one-regular {
+/*.alfa-slab-one-regular {
   font-family: "Alfa Slab One", serif;
   font-weight: 400;
   font-style: normal;
-}
+}*/
 
 footer {
   background-color: #bb4c20;
 }
 
 .hero {
-  background-image: url("../img/01.jpeg") no-repeat;
+  background: url("../img/header.jpg") no-repeat;
   background-size: cover;
   height: 0.5vh;
   min-height: 600px;
+  color: white
+}
+
+h1, h2 {
+    font-family: "Alfa Slab One", serif;
 }
