@@ -5,7 +5,7 @@
 }*/
 
 footer {
-  background-color: #5a5755;
+  background-color: #aaaa;
 }
 
 .hero {
@@ -35,16 +35,14 @@ h1, h2 {
     font-family: "Alfa Slab One", serif;
     text-decoration: none;
     font-size: 1.2rem;
-    color: #25201e;
+    color: rgb(22, 22, 22);
     transition: all 0.2s ease-in-out;
-    display: flex;
-    align-items:center;
-    gap: 12px;
+    display: block;
 }
 
 .lista-novedades li a:hover {
-    background-color: #5f534d;
-    color: #fff;
+    background-color: #db991fea;
+    color: #ffff;
 }
 
 .lista-novedades li a img {
@@ -63,11 +61,11 @@ h1, h2 {
 }
 
 .testimonios {
-    background-color:white;
-    padding-bottom: 4rem !important;
+    background-color:#dbbb7f;
+    padding-bottom: 2rem !important;
 }
 
 .testimonio {
     text-align:center;
-    padding: 50px 20px;
+    padding: 30px 20px;
 }
