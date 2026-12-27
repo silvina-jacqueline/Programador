@@ -43,6 +43,7 @@ h1, h2 {
 .lista-novedades li a:hover {
     background-color: #db991fea;
     color: #ffff;
+    border-radius: 10px;
 }
 
 .lista-novedades li a img {
