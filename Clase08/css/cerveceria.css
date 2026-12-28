@@ -75,7 +75,19 @@ h1, h2 {
     background-color: #e9b555ea ;
 }
 
-.mapa{
+/*.mapa {
     width: 100%;
     aspect-ratio: 1.2;
+}*/
+
+textarea {
+    resize: none
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.scroll_section {
+    scroll-margin-top: 58px;
 }
