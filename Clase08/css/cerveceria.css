@@ -41,7 +41,7 @@ h1, h2 {
 }
 
 .lista-novedades li a:hover {
-    background-color: #db991fea;
+    background-color: #e4a530ea;
     color: #ffff;
     border-radius: 10px;
 }
@@ -62,11 +62,20 @@ h1, h2 {
 }
 
 .testimonios {
-    background-color:#dbbb7f;
+    background-color:#f5d393ea;
     padding-bottom: 2rem !important;
 }
 
 .testimonio {
     text-align:center;
     padding: 30px 20px;
+}
+
+.staff {
+    background-color: #e9b555ea ;
+}
+
+.mapa{
+    width: 100%;
+    aspect-ratio: 1.2;
 }
